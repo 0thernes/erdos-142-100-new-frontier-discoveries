@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you reference these machine-checked Lean 4.35.0 theorems or manuscripts, please cite them using the metadata below."
+type: software
+title: "One Hundred Machine-Checked Frontier Theorems and Sharper A01-A05 Bounds for Erdos Problem #142 (Zero-Mathlib, Choice-Free Lean 4.35.0)"
+version: "1.0.0"
+date-released: "2026-12-15"
+authors:
+  - family-names: "Donahue"
+    given-names: "Alexander Stephen"
+    orcid: "https://orcid.org/0009-0006-8168-9648"
+    email: "0_0@0thernes.art"
+    affiliation: "Independent Researcher, Spokane, Washington, USA"
+repository-code: "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries"
+url: "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries"
+license: Apache-2.0
+keywords:
+  - "Erdos Problem 142"
+  - "Szemeredi theorem"
+  - "arithmetic progressions"
+  - "Gowers norms"
+  - "Behrend construction"
+  - "Ruzsa triangle inequality"
+  - "Ellenberg-Gijswijt"
+  - "Sarkozy theorem"
+  - "Lean 4"
+  - "formal verification"
+  - "zero-Mathlib"

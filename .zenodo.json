@@ -1,0 +1,31 @@
+{
+  "title": "One Hundred Machine-Checked Frontier Theorems and Sharper A01-A05 Bounds for Erdős Problem #142 (Zero-Mathlib, Choice-Free Lean 4.35.0)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-15",
+  "description": "Preprint (not peer reviewed). Erdős Problem #142 remains OPEN. Zero-Mathlib, 100% choice-free Lean 4.35.0 formalization of 100 brand-new frontier theorems (N001-N100 across 10 mathematical pillars) plus 20 constructive non-vacuity witnesses (nv01-nv20) and 15 formal adversarial sharpness proofs (at01-at15) — 135/135 declarations strictly within [propext, Quot.sound] (zero Classical.choice, zero sorry, zero custom axioms, zero native_decide; audited across 5/5 ABI-compatible independent Lean 4.35.0 kernels including hard-error nanoda_bin; 4/4 live negative tamper gate), independent exact-arithmetic Python oracle (100/100 PASS), 13/13 pytest suite, 4 visually inspected 300-DPI figures, and two zero-warning AMS-LaTeX manuscripts (8-page A01-A05 Winning Fronts & Sharper Bounds paper + 9-page 100-Discovery Compendium) with clean-room verified arXiv tarballs.",
+  "creators": [
+    {
+      "name": "Donahue, Alexander Stephen",
+      "affiliation": "Independent Researcher, Spokane, WA, USA",
+      "orcid": "0009-0006-8168-9648"
+    }
+  ],
+  "license": "Apache-2.0",
+  "access_right": "open",
+  "keywords": [
+    "Erdos Problem 142",
+    "Szemeredi theorem",
+    "arithmetic progressions",
+    "Gowers norms",
+    "Behrend construction",
+    "Rankin lower bounds",
+    "Ruzsa triangle inequality",
+    "Ellenberg-Gijswijt",
+    "Sarkozy theorem",
+    "Lean 4",
+    "formal verification",
+    "zero-Mathlib"
+  ],
+  "notes": "Preprint (Not Peer Reviewed). Erdős Problem #142 remains OPEN; no asymptotic resolution of r_k(N) is claimed. AI-assisted proof engineering and typesetting under human direction by Alexander Stephen Donahue is transparently disclosed in paper/main.tex, paper_a01_a05/main.tex, and LIMITATIONS.md. Local lean4lean.exe nightly-vs-release .olean ABI mismatch is honestly documented in LIMITATIONS.md; all 135 declarations pass 5/5 ABI-compatible independent kernels (lean, leanchecker-paranoid, con-leche, con-ron, nanoda_bin)."
+}

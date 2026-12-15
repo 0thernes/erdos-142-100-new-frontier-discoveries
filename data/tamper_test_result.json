@@ -1,0 +1,50 @@
+{
+  "timestamp_utc": "2026-12-15T16:18:32Z",
+  "permitted_axioms": [
+    "Quot.sound",
+    "propext"
+  ],
+  "probes_total": 4,
+  "probes_rejected": 4,
+  "all_4_rejected": true,
+  "probes": [
+    {
+      "probe": "1_sorry_injection",
+      "rc": 0,
+      "sec": 2.03,
+      "output": "L:\\Erdos 142\\04_Research_Campaigns\\16_Dec15_Erdos142_100_New_Frontier_Discoveries_And_A01_A05_Bounds\\lean\\tmpvxo3_i_l.lean:2:8: warning: declaration uses `sorry`\n'fake_N001' depends on axioms: [sorryAx]",
+      "detected_unpermitted": [
+        "sorryAx"
+      ],
+      "rejected_by_gate": true
+    },
+    {
+      "probe": "2_custom_axiom_injection",
+      "rc": 0,
+      "sec": 2.02,
+      "output": "'fake_N001' depends on axioms: [evil_oracle]",
+      "detected_unpermitted": [
+        "evil_oracle"
+      ],
+      "rejected_by_gate": true
+    },
+    {
+      "probe": "3_native_decide_injection",
+      "rc": 0,
+      "sec": 2.52,
+      "output": "'fake_nd' depends on axioms: [fake_nd._native.native_decide.ax_1_1]",
+      "detected_unpermitted": [
+        "fake_nd._native.native_decide.ax_1_1"
+      ],
+      "rejected_by_gate": true
+    },
+    {
+      "probe": "4_statement_drift_rejection",
+      "rc": 1,
+      "sec": 2.57,
+      "output": "L:\\Erdos 142\\04_Research_Campaigns\\16_Dec15_Erdos142_100_New_Frontier_Discoveries_And_A01_A05_Bounds\\lean\\tmp_o1hushe.lean:2:81: error: Type mismatch\n  Solution.N001\nhas type\n  Challenge.N001_Spec\nbut is expected to have type\n  \u2200 (T : Nat), T ^ 6 < 6 * Frontier100.Part01.sumPow 5 T",
+      "detected_unpermitted": [],
+      "rejected_by_gate": true
+    }
+  ]
+}
