@@ -1,5 +1,9 @@
-import Frontier100.Core
-import Frontier100.Part03_AbelReciprocalThresholds
+module
+
+public import Frontier100.Core
+public import Frontier100.Part03_AbelReciprocalThresholds
+
+@[expose] public section
 
 /-!
 # Pillar 7 (N061–N070): Additive Energy, Ruzsa Triangle & PFR / Entropy Fibring

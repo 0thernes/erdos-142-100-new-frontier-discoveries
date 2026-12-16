@@ -81,3 +81,10 @@ See `REPLICATION.md` for full reproduction instructions, `CLAIMS.md` for claim-b
 
 - Code, Lean 4 formalizations, and Python scripts: **Apache License 2.0** (`LICENSE`).
 - Manuscripts, figures, and documentation: **Creative Commons Attribution 4.0 International (CC-BY-4.0)** (`LICENSE-DOCS`).
+
+---
+
+## Archival & Palomar Registry Provenance (`v1.1.0`)
+
+- **Software Heritage Snapshot SWHID (`v1.0.0`):** `swh:1:snp:056fea5be44150d31afdced7310c9ec0932816ab` ([browse archive](https://archive.softwareheritage.org/swh:1:snp:056fea5be44150d31afdced7310c9ec0932816ab/))
+- **Palomar Registry Readiness:** All `.lean` files use Lean 4.35 `module` headers; standalone zero-import `lean/PalomarChallenge.lean` paired with choice-free `lean/PalomarSolution.lean` passes `lake comparator --config lean/comparator.json` strictly within `["propext", "Quot.sound"]`, and `formalization.yaml` validates against Palomar `v0.4` schema.

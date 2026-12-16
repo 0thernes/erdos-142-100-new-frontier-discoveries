@@ -1,4 +1,8 @@
-import Challenge
+module
+
+public import Challenge
+
+@[expose] public section
 
 /-!
 # Solution — Zero-Mathlib, Zero-Classical.choice Machine-Checked Proofs for N001–N100

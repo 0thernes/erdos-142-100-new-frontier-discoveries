@@ -1,69 +1,138 @@
-schema_version: "1.0"
-project: "erdos-142-100-new-frontier-discoveries"
-version: "1.0.0"
-author: "Alexander Stephen Donahue"
-orcid: "0009-0006-8168-9648"
-affiliation: "Independent Researcher, Spokane, Washington, USA"
-toolchain: "leanprover/lean4:v4.35.0"
-dependencies: []
-mathlib: false
-compiler_options:
-  autoImplicit: false
-  relaxedAutoImplicit: false
-challenge_file:
-  path: "lean/Challenge.lean"
-  lines: 222
-  bytes: 25175
-  palomar_compliant: true
-modules:
-  - "Frontier100.Core"
-  - "Frontier100.Part01_SiftingIterationBounds"
-  - "Frontier100.Part02_HigherOrderGowersK4K5"
-  - "Frontier100.Part03_AbelReciprocalThresholds"
-  - "Frontier100.Part04_SharperLowerBoundsK3"
-  - "Frontier100.Part05_SharperLowerBoundsK4K5"
-  - "Frontier100.Part06_SharperUpperBoundsK3K4K5"
-  - "Frontier100.Part07_AdditiveEnergySumsetsPFR"
-  - "Frontier100.Part08_FiniteFieldsPolynomialsTensors"
-  - "Frontier100.Part09_PolynomialCornersSarkozy"
-  - "Frontier100.Part10_StructuralBarriersTransferenceMaster"
-  - "Frontier100"
-  - "Challenge"
-  - "Solution"
-  - "NonVacuity"
-  - "AdversarialTests"
-  - "VerifyAxioms"
-audited_modules:
-  - "Solution"
-  - "NonVacuity"
-  - "AdversarialTests"
-axioms:
-  permitted:
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/v0.4.schema.json
+# SPDX-License-Identifier: Apache-2.0
+version: "v0.4"
+release_version: "1.1.0"
+
+project:
+  name: "One Hundred Machine-Checked Frontier Discoveries (N001–N100) and Winning Fronts A01–A05 for Erdős Problem #142"
+  description: >-
+    Standalone zero-Mathlib, 100% choice-free Lean 4.35.0 compendium of 100 theorems (N001–N100)
+    across ten pillars, 20 constructive non-vacuity witnesses, and 15 adversarial sharpness proofs
+    (135 audited declarations strictly within [propext, Quot.sound], zero Classical.choice, zero
+    sorry, zero native_decide). The isolated zero-import PalomarChallenge.lean surface specifies
+    six flagship theorems (Raghavan March 2026 q=5 sifting wall, cubic-phase exponential U^3/U^4
+    separation on F_2^{3n}, 8x centered zero-sum hyperplane Behrend compression, sharp width-4
+    and width-2m^2 hyperplane annuli, exact finite ceilings r_3(19)<=8, r_4(16)<=10, r_5(22)<=16,
+    and Ellenberg-Gijswijt n=4 threshold 45<81) discharged by PalomarSolution.lean. Erdős Problem
+    #142 remains OPEN for all k >= 3.
+  authors:
+    - name: "Alexander Stephen Donahue"
+      github: "0thernes"
+      orcid: "0009-0006-8168-9648"
+      affiliation: "Independent Researcher, Spokane, Washington, USA"
+  responsible_maintainers:
+    - name: "Alexander Stephen Donahue"
+      github: "0thernes"
+      orcid: "0009-0006-8168-9648"
+      email: "0_0@0thernes.art"
+  license: "Apache-2.0"
+
+classification:
+  arxiv:
+    - "math.NT"
+    - "math.CO"
+    - "cs.LO"
+  msc2020:
+    - "11B25"
+    - "11B30"
+    - "05D10"
+    - "68V20"
+
+sources:
+  - title: "One Hundred Machine-Checked Frontier Discoveries for Erdős Problem #142 and Winning Fronts A01–A05"
+    authors:
+      - "Alexander Stephen Donahue"
+    id: "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries"
+    type: "original-proof"
+    location: "Theorems N001–N100 (Palomar flagship subset: N001, N016, N034, N045–N046, N053–N055, N072)"
+    relationship: "formalizes"
+    author_endorsement: "participated"
+    note: >-
+      Original preprints (not peer reviewed) by Alexander Stephen Donahue. Software Heritage
+      archive snapshot: swh:1:snp:056fea5be44150d31afdced7310c9ec0932816ab.
+  - title: "Improved bounds for 3-progressions"
+    authors:
+      - "Rushil Raghavan"
+    id: "https://arxiv.org/abs/2603.27045"
+    type: "article"
+    location: "q=5 sifting exponent context for Theorem N001"
+    relationship: "background"
+    author_endorsement: "not-contacted"
+    note: "External March 2026 k=3 upper bound context; N001 formalizes the exact discrete q=5 Faulhaber sifting wall."
+
+related_formalizations:
+  - id: "https://github.com/0thernes/erdos-142-grand-attack-reductions-barriers"
+    relationship: "builds-on"
+    note: "Campaign 15 twelve-reduction strategic attack (A01–A12)."
+
+status:
+  scope: >-
+    Complete zero-Mathlib, choice-free Lean 4.35.0 verification of all 6 compared flagship
+    theorems in lean/PalomarSolution.lean discharging the 6 deliberate by sorry placeholders in
+    the zero-import lean/PalomarChallenge.lean file (zero sorry in definitions; zero sorry,
+    zero Classical.choice, zero native_decide in all proof modules). All 135 declarations in
+    Solution, NonVacuity, and AdversarialTests audit strictly within [propext, Quot.sound].
+    Erdős Problem #142 remains OPEN asymptotically.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
     - "propext"
     - "Quot.sound"
-  zero_classical_choice: true
-  forbidden_present: false
-  sorry_count: 0
-  admit_count: 0
-  custom_axiom_count: 0
-  native_decide_count: 0
-  partial_def_count: 0
-  choice_free_theorems: 135
-  total_audited_theorems: 135
-  axiom_free_adversarial_theorems: 9
-kernels:
-  abi_compatible_passed:
-    - "lean"
-    - "leanchecker-paranoid"
-    - "con-leche"
-    - "con-ron"
-    - "nanoda_bin"
-  abi_mismatch_documented:
-    - name: "lean4lean"
-      classification: "issue"
-      reason: "Installed local lean4lean.exe embeds 4.35.0-nightly-2026-09-06 and rejects Lean 4.35.0 Release Init/Prelude.olean with incompatible header."
-witnesses:
-  non_vacuity_count: 20
-  adversarial_counterexample_count: 15
-  live_tamper_probes_passed: 4
-  live_tamper_probes_total: 4
+  main_results:
+    - declaration: "Frontier100.Palomar.n001_raghavan_q5_sifting_wall"
+      file: "lean/PalomarSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound"]
+      comparator_config: "lean/comparator.json"
+    - declaration: "Frontier100.Palomar.n016_cubic_phase_u3_u4_exponential_separation"
+      file: "lean/PalomarSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound"]
+      comparator_config: "lean/comparator.json"
+    - declaration: "Frontier100.Palomar.n034_behrend_8x_centered_hyperplane_compression"
+      file: "lean/PalomarSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound"]
+      comparator_config: "lean/comparator.json"
+    - declaration: "Frontier100.Palomar.n045_n046_sharp_hyperplane_annuli_k4_k5"
+      file: "lean/PalomarSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound"]
+      comparator_config: "lean/comparator.json"
+    - declaration: "Frontier100.Palomar.n053_n055_exact_ceilings_k3_k4_k5"
+      file: "lean/PalomarSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound"]
+      comparator_config: "lean/comparator.json"
+    - declaration: "Frontier100.Palomar.n072_ellenberg_gijswijt_threshold_n4"
+      file: "lean/PalomarSolution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Quot.sound"]
+      comparator_config: "lean/comparator.json"
+
+fidelity:
+  divergences: >-
+    All six compared theorems are exact integer/combinatorial theorems verified strictly in
+    [propext, Quot.sound]. Asymptotic analytic upper bounds for Erdős Problem #142 remain open
+    and are not claimed resolved.
+
+automation:
+  methods:
+    - method: "manual"
+      prompting_notes: "Alexander Stephen Donahue directed theorem discovery, bound targets across k=3,4,>=5, honest epistemic framing, and verification standards."
+    - method: "agent"
+      models:
+        - "Gemini"
+      framework: "Antigravity"
+      tool_setup: "Standalone zero-Mathlib Lean 4.35.0 (autoImplicit=false), leanchecker-paranoid, con-leche, con-ron, nanoda_bin, lake comparator."
+      prompting_notes: "Assisted with choice-free Lean 4.35.0 proof construction, exact Python oracle checks, figures, and AMS-LaTeX typesetting."
+
+review:
+  status: "self-assessed"
+  reviewers:
+    - "Alexander Stephen Donahue"
+  notes: >-
+    Preprint (not externally peer-reviewed). Independently verified across 5 ABI-compatible
+    Lean 4.35.0 kernels (lean --wfail, leanchecker-paranoid, con-leche, con-ron, nanoda_bin
+    with strict [propext, Quot.sound]), official lake comparator, a 4/4 live negative tamper
+    gate, and an independent 100/100 exact-arithmetic Python oracle.

@@ -206,10 +206,13 @@ def test_challenge_auditability_and_static_hygiene():
     assert len(lean_files) >= 16
     for f in lean_files:
         raw = f.read_text(encoding="utf-8")
+        assert raw.splitlines()[0].strip() == "module", f"Missing Palomar `module` header in {f.name}"
         # Strip comments before checking for sorry/axiom tokens
         no_block = re.sub(r"/-.*?-/", "", raw, flags=re.DOTALL)
         no_line = "\n".join(re.sub(r"--.*$", "", ln) for ln in no_block.splitlines())
         for pat in forbidden:
+            if f.name == "PalomarChallenge.lean" and pat == r"\bsorry\b":
+                continue
             assert not re.search(pat, no_line, flags=re.MULTILINE), f"Forbidden pattern {pat!r} in {f.name}"
 
 

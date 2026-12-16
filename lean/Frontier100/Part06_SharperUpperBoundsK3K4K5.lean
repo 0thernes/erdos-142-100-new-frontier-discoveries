@@ -1,6 +1,10 @@
-import Frontier100.Core
-import Frontier100.Part01_SiftingIterationBounds
-import Frontier100.Part03_AbelReciprocalThresholds
+module
+
+public import Frontier100.Core
+public import Frontier100.Part01_SiftingIterationBounds
+public import Frontier100.Part03_AbelReciprocalThresholds
+
+@[expose] public section
 
 /-!
 # Pillar 6 (N051–N060): Sharper Upper Bounds for $k = 3$, $k = 4$, $k \ge 5$

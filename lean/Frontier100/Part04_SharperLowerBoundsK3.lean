@@ -1,5 +1,9 @@
-import Frontier100.Core
-import Frontier100.Part03_AbelReciprocalThresholds
+module
+
+public import Frontier100.Core
+public import Frontier100.Part03_AbelReciprocalThresholds
+
+@[expose] public section
 
 /-!
 # Pillar 4 (N031–N040): Sharper Lower Bounds for $k = 3$

@@ -1,5 +1,9 @@
-import Frontier100.Core
-import Frontier100.Part03_AbelReciprocalThresholds
+module
+
+public import Frontier100.Core
+public import Frontier100.Part03_AbelReciprocalThresholds
+
+@[expose] public section
 
 /-!
 # Pillar 8 (N071–N080): Finite Fields, Slice Rank, Bruhat–Tits & Symplectic Geometry

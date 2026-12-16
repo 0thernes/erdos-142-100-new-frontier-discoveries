@@ -1,6 +1,10 @@
-import Frontier100.Core
-import Frontier100.Part03_AbelReciprocalThresholds
-import Frontier100.Part04_SharperLowerBoundsK3
+module
+
+public import Frontier100.Core
+public import Frontier100.Part03_AbelReciprocalThresholds
+public import Frontier100.Part04_SharperLowerBoundsK3
+
+@[expose] public section
 
 /-!
 # Pillar 5 (N041–N050): Sharper Lower Bounds for $k = 4$ and $k \ge 5$

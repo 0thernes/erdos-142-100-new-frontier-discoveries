@@ -1,4 +1,8 @@
-import Solution
+module
+
+public import Solution
+
+@[expose] public section
 
 /-!
 # AdversarialTests — 15 Formal Sharpness & Counterexample Proofs (at01–at15)

@@ -1,4 +1,8 @@
-import Frontier100.Core
+module
+
+public import Frontier100.Core
+
+@[expose] public section
 
 /-!
 # Pillar 3 (N021–N030): Sharp Reciprocal-Sum Bridges & Erdős #3 Thresholds

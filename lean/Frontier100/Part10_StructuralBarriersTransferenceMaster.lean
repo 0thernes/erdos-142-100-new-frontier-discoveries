@@ -1,13 +1,17 @@
-import Frontier100.Core
-import Frontier100.Part01_SiftingIterationBounds
-import Frontier100.Part02_HigherOrderGowersK4K5
-import Frontier100.Part03_AbelReciprocalThresholds
-import Frontier100.Part04_SharperLowerBoundsK3
-import Frontier100.Part05_SharperLowerBoundsK4K5
-import Frontier100.Part06_SharperUpperBoundsK3K4K5
-import Frontier100.Part07_AdditiveEnergySumsetsPFR
-import Frontier100.Part08_FiniteFieldsPolynomialsTensors
-import Frontier100.Part09_PolynomialCornersSarkozy
+module
+
+public import Frontier100.Core
+public import Frontier100.Part01_SiftingIterationBounds
+public import Frontier100.Part02_HigherOrderGowersK4K5
+public import Frontier100.Part03_AbelReciprocalThresholds
+public import Frontier100.Part04_SharperLowerBoundsK3
+public import Frontier100.Part05_SharperLowerBoundsK4K5
+public import Frontier100.Part06_SharperUpperBoundsK3K4K5
+public import Frontier100.Part07_AdditiveEnergySumsetsPFR
+public import Frontier100.Part08_FiniteFieldsPolynomialsTensors
+public import Frontier100.Part09_PolynomialCornersSarkozy
+
+@[expose] public section
 
 /-!
 # Pillar 10 (N091–N100): Probabilistic Alteration, Duality, CRT & Master Synthesis

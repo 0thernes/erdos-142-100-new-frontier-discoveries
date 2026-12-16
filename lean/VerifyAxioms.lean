@@ -1,6 +1,8 @@
-import Solution
-import NonVacuity
-import AdversarialTests
+module
+
+public import Solution
+public import NonVacuity
+public import AdversarialTests
 
 /-!
 # VerifyAxioms — Complete Axiom Audit of All 135 Machine-Checked Declarations

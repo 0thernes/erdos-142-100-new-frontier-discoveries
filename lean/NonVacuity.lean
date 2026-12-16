@@ -1,4 +1,8 @@
-import Solution
+module
+
+public import Solution
+
+@[expose] public section
 
 /-!
 # NonVacuity — 20 Constructive Non-Vacuity Witnesses (nv01–nv20)

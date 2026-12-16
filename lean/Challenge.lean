@@ -1,4 +1,8 @@
-import Frontier100
+module
+
+public import Frontier100
+
+@[expose] public section
 
 /-!
 # Challenge — Auditable Formal Specification for Erdős Problem #142 (100 New Frontier Discoveries N001–N100)
