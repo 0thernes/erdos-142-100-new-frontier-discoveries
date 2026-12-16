@@ -86,5 +86,7 @@ See `REPLICATION.md` for full reproduction instructions, `CLAIMS.md` for claim-b
 
 ## Archival & Palomar Registry Provenance (`v1.1.0`)
 
+- **Zenodo Archival DOI (`v1.1.0`):** [`10.5281/zenodo.25266879`](https://doi.org/10.5281/zenodo.25266879)
+
 - **Software Heritage Snapshot SWHID (`v1.0.0`):** `swh:1:snp:056fea5be44150d31afdced7310c9ec0932816ab` ([browse archive](https://archive.softwareheritage.org/swh:1:snp:056fea5be44150d31afdced7310c9ec0932816ab/))
 - **Palomar Registry Readiness:** All `.lean` files use Lean 4.35 `module` headers; standalone zero-import `lean/PalomarChallenge.lean` paired with choice-free `lean/PalomarSolution.lean` passes `lake comparator --config lean/comparator.json` strictly within `["propext", "Quot.sound"]`, and `formalization.yaml` validates against Palomar `v0.4` schema.

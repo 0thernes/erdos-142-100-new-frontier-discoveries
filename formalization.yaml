@@ -45,10 +45,10 @@ sources:
     id: "https://github.com/0thernes/erdos-142-100-new-frontier-discoveries"
     type: "original-proof"
     location: "Theorems N001–N100 (Palomar flagship subset: N001, N016, N034, N045–N046, N053–N055, N072)"
-    relationship: "formalizes"
+    relationship: "other"
     author_endorsement: "participated"
     note: >-
-      Original preprints (not peer reviewed) by Alexander Stephen Donahue. Software Heritage
+      Original preprints (not peer reviewed) by Alexander Stephen Donahue. Zenodo DOI: https://doi.org/10.5281/zenodo.25266879 . Software Heritage
       archive snapshot: swh:1:snp:056fea5be44150d31afdced7310c9ec0932816ab.
   - title: "Improved bounds for 3-progressions"
     authors:
