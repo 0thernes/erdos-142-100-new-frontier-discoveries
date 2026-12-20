@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased verification and citation correction
+
+The citation now identifies the [v1.1.0 source commit](https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/tree/27abec2c0c67f3e5169dbda7a3876cbdab664cc8). The template follows that edition. [Replication notes](REPLICATION.md#archive-comparison) distinguish the two deposited ZIPs from the labels assigned by the registry. The original timestamp files remain unchanged. CI checks the current manifest and enforces the dependency policy on 141 named declarations. The manuscripts and proof sources are unchanged.
+
 All notable changes to this research repository are documented in this file.
 
 ## [1.0.0] - 2026-12-15

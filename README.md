@@ -1,11 +1,13 @@
 # Erdős Problem #142 — 100 New Machine-Checked Frontier Discoveries & Sharper A01–A05 Bounds
 
-> **Status:** Preprint (not peer reviewed) · **Erdős Problem #142 remains OPEN** for all $k \ge 3$ · Version `1.0.0` (December 15, 2026)  
+> **Status:** Preprint (not peer reviewed) · **Erdős Problem #142 remains OPEN** for all $k \ge 3$ · Cited source tag [v1.1.0](https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/tree/27abec2c0c67f3e5169dbda7a3876cbdab664cc8)  
 > **Author:** Alexander Stephen Donahue · Independent Researcher, Spokane, Washington, USA · [ORCID 0009-0006-8168-9648](https://orcid.org/0009-0006-8168-9648) · `0_0@0thernes.art`
 
 ---
 
 ## Current files and the historical timestamp
+
+The historical verification table records runs on compatible tools. Some modes share an implementation or exported data. Do not infer five independent proof systems. Check the manifest before running the oracles and tamper tests, which overwrite saved reports. Use a disposable checkout for those runs.
 
 For this revision, check [MANIFEST.sha256](MANIFEST.sha256) on an LF checkout
 with `sha256sum -c MANIFEST.sha256`. It lists every tracked file except
@@ -50,16 +52,16 @@ We publish **two zero-warning AMS-LaTeX manuscripts** (with clean-room verified 
 
 ---
 
-## Independent Multi-Kernel Verification (5/5 ABI-Compatible Kernels + 4/4 Tamper Gate)
+## Historical checker results and tamper tests
 
 Every single declaration across `Solution` (100), `NonVacuity` (20), and `AdversarialTests` (15) compiles under `lake build --wfail` with **zero Mathlib**, **zero warnings**, **zero `sorry`**, **zero custom axioms**, **zero `native_decide`**, and **zero `Classical.choice`** (`axioms ⊆ [propext, Quot.sound]`).
 
-| Independent Kernel / Gate | `Solution` (100) | `NonVacuity` (20) | `AdversarialTests` (15) | Notes |
+| Checker or test | `Solution` (100) | `NonVacuity` (20) | `AdversarialTests` (15) | Notes |
 |---|---|---|---|---|
 | `lean` (`lake build --wfail`) | **PASS** (0.33s) | **PASS** | **PASS** | Official C++ kernel, 0 errors, 0 warnings |
 | `leanchecker-paranoid --fresh` | **PASS** (135.99s) | **PASS** (181.93s) | **PASS** (158.45s) | Strict fresh full-environment re-checker |
-| `con-leche` (on `leanexport`) | **PASS** (10.25s) | **PASS** (6.52s) | **PASS** (6.40s) | Independent external kernel (31.2 MB + 15.8 MB + 6.0 MB exports) |
-| `con-ron` (on `leanexport`) | **PASS** (5.63s) | **PASS** (2.89s) | **PASS** (3.59s) | Independent external kernel |
+| `con-leche` (on `leanexport`) | **PASS** (10.25s) | **PASS** (6.52s) | **PASS** (6.40s) | External checker (31.2 MB + 15.8 MB + 6.0 MB exports) |
+| `con-ron` (on `leanexport`) | **PASS** (5.63s) | **PASS** (2.89s) | **PASS** (3.59s) | External checker |
 | `nanoda_bin` (Rust, 0-choice) | **PASS** (26.15s) | **PASS** (8.21s) | **PASS** (4.05s) | Hard-error mode: `permitted_axioms = ["propext", "Quot.sound"]` ONLY |
 | `lean4lean --fresh` (local binary) | ABI mismatch | ABI mismatch | ABI mismatch | Local binary embeds nightly-2026-09-06 vs release v4.35.0 (R7 documented) |
 | **Live Negative Tamper Gate** | **4/4 REJECTED** | — | — | Rejects `sorry`, custom `axiom`, `native_decide`, statement drift |
@@ -98,9 +100,9 @@ See `REPLICATION.md` for full reproduction instructions, `CLAIMS.md` for claim-b
 
 ---
 
-## Archival & Palomar Registry Provenance (`v1.1.0`)
+## Archive versions and verification
 
-- **Zenodo Archival DOI (`v1.1.0`):** [`10.5281/zenodo.25266879`](https://doi.org/10.5281/zenodo.25266879)
+The [v1.1.0 source](https://github.com/0thernes/erdos-142-100-new-frontier-discoveries/tree/27abec2c0c67f3e5169dbda7a3876cbdab664cc8) is the edition cited by CITATION.cff. [Zenodo](https://doi.org/10.5281/zenodo.25266879) lists 1.0.0 in the version field. The archive ZIP contains the files of the cited commit. The [archive comparison](REPLICATION.md#archive-comparison) lists both DOIs, both tag names and the ZIP digests. Cite the commit you actually used if you worked from main.
 
 - **Software Heritage Snapshot SWHID (`v1.0.0`):** `swh:1:snp:056fea5be44150d31afdced7310c9ec0932816ab` ([browse archive](https://archive.softwareheritage.org/swh:1:snp:056fea5be44150d31afdced7310c9ec0932816ab/))
-- **Palomar Registry Readiness:** All `.lean` files use Lean 4.35 `module` headers; standalone zero-import `lean/PalomarChallenge.lean` paired with choice-free `lean/PalomarSolution.lean` passes `lake comparator --config lean/comparator.json` strictly within `["propext", "Quot.sound"]`, and `formalization.yaml` validates against Palomar `v0.4` schema.
+- The comparator checks the targets listed in [comparator.json](lean/comparator.json). A local or CI run alone gives no evidence of registry acceptance.

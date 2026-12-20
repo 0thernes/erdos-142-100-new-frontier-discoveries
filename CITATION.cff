@@ -1,8 +1,9 @@
 cff-version: 1.2.0
-message: "If you reference these machine-checked Lean 4.35.0 theorems or manuscripts, please cite them using the metadata below."
+message: "This citation identifies the v1.1.0 source tag. Its Zenodo record lists 1.0.0. For a later revision, cite its full Git commit as well."
 type: software
 title: "One Hundred Machine-Checked Frontier Theorems and Sharper A01-A05 Bounds for Erdos Problem #142 (Zero-Mathlib, Choice-Free Lean 4.35.0)"
 version: "1.1.0"
+commit: "27abec2c0c67f3e5169dbda7a3876cbdab664cc8"
 doi: "10.5281/zenodo.25266879"
 date-released: "2026-12-15"
 authors:
