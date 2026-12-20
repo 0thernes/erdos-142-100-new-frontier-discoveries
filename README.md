@@ -5,6 +5,20 @@
 
 ---
 
+## Current files and the historical timestamp
+
+For this revision, check [MANIFEST.sha256](MANIFEST.sha256) on an LF checkout
+with `sha256sum -c MANIFEST.sha256`. It lists every tracked file except
+itself. The entries hash the exact file contents stored by Git. Record the
+commit ID with your results.
+
+[CHECKSUMS.sha256](CHECKSUMS.sha256) and the adjacent `.tsr` and `.ots`
+files preserve an earlier timestamp submission. Those receipts concern
+the original list, whose SHA-256 digest is
+`179e3640e1760dd3344de9b44975d14cac197fcb7c97cddf787800ccb0e740c4`. Some entries predate later edits.
+Use that file only when investigating the original submission. The
+receipts do not authenticate the new inventory, authorship or the proofs.
+
 ## Executive Summary
 
 This repository presents a **zero-Mathlib, 100% choice-free Lean 4.35.0** formalization of **100 brand-new, zero-overlap frontier theorems (`N001`–`N100`)** spanning ten mathematical pillars for Erdős Problem #142 ($r_k(N)$ across $k=3$, $k=4$, and $k\ge 5$), accompanied by **20 constructive non-vacuity witnesses (`nv01`–`nv20`)** and **15 formal adversarial sharpness/counterexample proofs (`at01`–`at15`)** — **135 audited Lean declarations in total**.
